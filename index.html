@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haseeb</title>
+  <link rel="stylesheet" href="style.css?v=1.0.1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <!-- nav-bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">Ab Haseeb</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#Testimonials">Testimonials</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact-section">contact</a>
+            </li>
+
+
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- hero section -->
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- Slide 1: Intro -->
+          <div class="carousel-item active">
+            <div class="row align-items-center">
+              <div class="col-lg-7 col-md-7 col-sm-12 hero-content fade-in pt-5">
+                <h1>Hi, I’m Ab Haseeb</h1>
+                <h3>Creative Frontend Developer</h3>
+                <p>
+                  I craft visually appealing and high-performance web experiences using modern frontend technologies,
+                  focused
+                  on usability and clean design.
+                </p>
+                <button type="button" class="btn btn-primary">View My Work</button>
+              </div>
+              <div class="col-lg-5 col-md-5 col-sm-12 text-center mt-5 mt-lg-0">
+                <img src="images/my.png" alt="" class="img-fluid profile-img">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: Modern Technologies -->
+          <div class="carousel-item">
+            <div class="row align-items-center">
+              <div class="col-lg-7 col-md-7 col-sm-12 hero-content fade-in pt-5">
+                <h1>Modern Technologies</h1>
+                <h3>React, Node.js, Bootstrap & More</h3>
+                <p>
+                  I work with modern web technologies to build fast, responsive, and user-friendly web applications.
+                </p>
+                <button type="button" class="btn btn-primary">See My Projects</button>
+              </div>
+              <div class="col-lg-5 col-md-5 col-sm-12 text-center mt-5 mt-lg-0">
+                <img src="images/my.png" alt="" class="img-fluid profile-img">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: Your Goal -->
+          <div class="carousel-item">
+            <div class="row align-items-center">
+              <div class="col-lg-7 col-md-7 col-sm-12 hero-content fade-in pt-5">
+                <h1>My Goal</h1>
+                <h3>Become a Full Stack MERN Developer</h3>
+                <p>
+                  I aim to master the MERN stack to build scalable and modern web applications that solve real-world
+                  problems.
+                </p>
+                <button type="button" class="btn btn-primary">Follow My Journey</button>
+              </div>
+              <div class="col-lg-5 col-md-5 col-sm-12 text-center mt-5 mt-lg-0">
+                <img src="images/my.png" alt="" class="img-fluid profile-img">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Optional: Hero Wave -->
+    <svg class="hero-wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <path fill="#ecf0f1" fill-opacity="1"
+        d="M0,64L40,58.7C80,53,160,43,240,74.7C320,107,400,181,480,181.3C560,181,640,107,720,106.7C800,107,880,181,960,192C1040,203,1120,149,1200,128C1280,107,1360,117,1400,122.7L1440,128L1440,320L1400,320C1360,320,1280,320,1200,320C1120,320,1040,320,960,320C880,320,800,320,720,320C640,320,560,320,480,320C400,320,320,320,240,320C160,320,80,320,40,320L0,320Z">
+      </path>
+    </svg>
+  </section>
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>About me</h2>
+          </div>
+
+        </div>
+      </div>
+      <div class="row align-items-center">
+        <div class="col-sm-12 col-lg-5 col-md-5 col-12">
+          <div class="about-img">
+            <img src="images/my2 (2).png" alt="" class="img-fluid">
+          </div>
+        </div>
+        <div
+          class="col-sm-12 col-lg-7 col-md-7 col-12 mt-lg-0 mt-5 mt-sm-m mt-md-4 mb-lg-0 mb-5 mb-sm-m mb-md-4  pb-lg-0 pb-5 pb-sm-m pb-md-4">
+          <h3>Creative Frontend Developer</h3>
+          <p>
+            I am a frontend web developer passionate about building modern, responsive, and high-performance user
+            interfaces.
+          </p>
+          <p>
+            I focus on writing clean code and crafting intuitive, visually appealing experiences that engage users and
+            deliver real value.
+          </p>
+          <div class="row">
+            <div class="col-sm-12 col-md-6 col-lg-6 col-12">
+              <div class="about-content">
+                <i class="fa-solid fa-paintbrush"></i>
+                <h4>Landing Pages</h4>
+                <p>Figma designs converted into responsive Tailwind CSS pages.</p>
+
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6 col-12">
+              <div class="about-content">
+                <i class="fa-solid fa-code"></i>
+                <h4>WEB DEVELOPMENT</h4>
+                <p>Build Responsive Interfaces for Modern Web</p>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- services -->
+  <section class="section-service bg-light" id="services">
+    <div class="container">
+
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>Services</h2>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Web Development</h3>
+            <p>Custom website development with modren technologies like HTML,CSS Javascript,Tailwind CSS and React.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Design</h3>
+            <p>Creating websites that look great and function perfectly on all devices and screen sizes.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <i class="fa-brands fa-wordpress"></i>
+            <h3>WordPress Development</h3>
+            <p>Creating custom WordPress themes and dynamic websites, including eCommerce stores with secure payment
+              gateways and user-friendly shopping experiences.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="service-card">
+            <i class="fa-solid fa-pencil"></i>
+            <h3>Expert Elementor Design</h3>
+            <p>Creating highly engaging, visually stunning, and fully responsive websites using Elementor that captivate
+              your audience and elevate your brand.</p>
+
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4 the">
+          <div class="service-card">
+            <i class=" fa-solid fa-rocket"></i>
+            <h3>Website Speed Optimization</h3>
+            <p>Improving your website’s loading speed and overall performance to ensure a fast, smooth, and seamless
+              user experience across all devices.</p>
+
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4 the">
+          <div class="service-card">
+            <i class="fa-solid fa-file-lines"></i>
+            <h3>Landing Page Design</h3>
+            <p>Transforming Figma designs into fully responsive, modern landing pages using the latest technologies like
+              Tailwind CSS, ensuring a seamless user experience across all devices.</p>
+          </div>
+
+        </div>
+      </div>
+
+  </section>
+  <!-- portfolio -->
+  <section id="portfolio" class="section-service">
+    <div class="container">
+
+      <!-- Section Title -->
+      <div class="row">
+        <div class="col-lg-12 text-center">
+          <div class="section-title">
+            <h2>My Portfolio</h2>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="row">
+        <div class="col-lg-12 text-center portfolio-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+          <button class="filter-btn" data-filter="business">Business</button>
+          <button class="filter-btn" data-filter="health">Health</button>
+          <button class="filter-btn" data-filter="blog">Blog</button>
+          <button class="filter-btn" data-filter="react">React.js</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Items -->
+      <div class="row portfolio-grid">
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="business">
+            <img src="images/bussinessp3.png" alt="agency" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>Business Website</h4>
+              <p>Professional Online Presence</p>
+              <a href="https://abhaseeb.engrabbas.com/task10/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+
+
+            </div>
+          </div>
+        </div>
+        <!-- react js -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="react">
+            <img src="images/react firrst.png" alt="agency" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>React Invoice Generator</h4>
+              <p>Smart Billing & Invoice Management System</p>
+              <a href="https://spiffy-bombolone-0ccece.netlify.app/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+
+
+            </div>
+          </div>
+        </div>
+
+        <!-- 2nd project -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="react">
+            <img src="images/pos.png" alt="agency" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>React Point of Sale (POS) System</h4>
+              <p>A modern POS system for managing products, generating invoices, and handling sales efficiently.</p>
+              <a href="https://sunny-pasca-9d6cd2.netlify.app//" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+
+
+            </div>
+          </div>
+        </div>
+        <!-- 3rd project trading app -->
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="react">
+            <img src="images/trading.png" alt="agency" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>SparkDexx Trading Platform</h4>
+              <p>A cutting-edge web app for trading digital assets, managing portfolios, tracking market trends, and
+                executing trades with speed and accuracy.</p>
+              <a href="https://majestic-bubblegum-e59f83.netlify.app//" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- react.js -->
+
+
+
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="business">
+            <img src="images/bussines4.png" alt="agency" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>Business Website</h4>
+              <p>Professional Online Presence</p>
+              <a href="https://abhaseeb.engrabbas.com/task11r/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="business">
+            <img src="images/bussniess1.jpg" alt="agency" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>Business Website</h4>
+              <p>Professional Online Presence</p>
+              <a href="https://abhaseeb.engrabbas.com/Skydream/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="business">
+            <img src="images/p-5-b.png" alt="agency" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>Business Website</h4>
+              <p>Professional Online Presence</p>
+
+              <a href="https://abhaseeb.engrabbas.com/task8/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="health">
+            <img src="images/gym1.png" alt="fitness" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>Fitness Web App</h4>
+              <p>Fitness Website</p>
+              <a href="https://abhaseeb.engrabbas.com/Task9/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="blog">
+            <img src="images/blog project2.jpg" alt="realestate" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>Blog Website</h4>
+              <p>Ideas, Knowledge & Inspiration</p>
+              <a href="https://abhaseeb.engrabbas.com/jobmount/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="blog">
+            <img src="images/blog project1.jpeg" alt="realestate" class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>Blog Website</h4>
+              <p>Ideas, Knowledge & Inspiration</p>
+              <a href="https://abhaseeb.engrabbas.com/report/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="portfolio-card" data-category="ecommerce">
+            <img src="images/my project ecomerce.png" alt="E-commerce Website"
+              class="portfolio-img rounded-4 img-fluid">
+            <div class="portfolio-overlay">
+              <h4>E-commerce Website</h4>
+              <p>Digital Store</p>
+              <a href="https://abhaseeb.engrabbas.com/task4/" target="_blank" class="btn btn-primary">
+                View More
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+
+    </div>
+    </div>
+  </section>
+  <!-- skils-->
+  <section id="skills" class="section-padding bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>My skills</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>HTML/CSS</h4>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Javascript</h4>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Bootstrap </h4>
+              <span>95%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 95%;"></div>
+            </div>
+          </div>
+
+
+        </div>
+        <div class="col-lg-6">
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Tailwind CSS</h4>
+              <span>90%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 90%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>React</h4>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 80%;"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>Wordpress</h4>
+              <span>80%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 80%;"></div>
+            </div>
+          </div>
+          <!-- backend -->
+          <div class="skill-item">
+            <div class="skill-info">
+              <h4>PHP</h4>
+              <span>60%</span>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-progress" style="width: 60%;"></div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+  </section>
+  <!-- tesstimonials -->
+  <section id="Testimonials" class="section-padding bg-light tesstimonials">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>What My Clients Say</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 col-md-6">
+          <div class="tesstimonial-card">
+            <img class="testimonial-img" src="images/client1.avif" alt="">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>“Abdul Haseeb delivered excellent results and maintained clear communication throughout the project.”</p>
+            <h4>-Sara Khan</h4>
+            <p>Project Manager-Web development</p>
+
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tesstimonial-card">
+            <img class="testimonial-img" src="images/client3.avif" alt="">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>“Abdul Haseeb demonstrated strong technical skills and delivered the project on time with great attention
+              to detail.”</p>
+            <h4>-Madam Aysha</h4>
+            <p>Project Manager-Web development</p>
+
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tesstimonial-card">
+            <img class="testimonial-img" src="images/client2.avif" alt="">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>“Abdul Haseeb delivered the project on time and ensured top-quality work. Highly recommended for any
+              freelancing project!”</p>
+            <h4>-Amir Raza</h4>
+            <p>Freelancer</p>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- contact -->
+  <section id="contact-section" class="section-padding contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h2>Contact Me</h2>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-6">
+          <form id="contactForm" action="send_email.php" method="POST">
+            <div class="mb-3">
+              <input type="text" class="form-control" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <input type="text" class="form-control" name="subject" placeholder="Your Subject" required>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" name="message" rows="7" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+          </form>
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0">
+          <div class="contact-info">
+            <h4 class="mb-4">Contact Information</h4>
+            <div class="contact-detail">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h5>Location</h5>
+                <p>Khanewal, Punjab, Pakistan</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h5>Email</h5>
+                <p>developerweb351@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h5>Phone</h5>
+                <p class="phone-call">
+                  <a href="tel:+923043537341">+92 304 3537341</a>
+                </p>
+                <p class="phone-call">
+                  <a href="tel:+923481298425">+92 348 1298425</a>
+                </p>
+              </div>
+            </div>
+            <div class="social-icons text-center mt-4">
+              <a href="https://www.facebook.com/share/17fL1h6PiS/" target="_blank" class="social-icon">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://www.instagram.com/abdulhaseeb3613?igsh=bmJtN2U1YmZ0OGZ0" class="social-icon">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="" class="social-icon">
+                <i class="fa-brands fa-linkedin"></i>
+              </a>
+              <a href="https://wa.me/message/D5NKADQEX5UWG1" class="social-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- footer -->
+  <footer>
+    <div class="container">
+      <p>&copy;2026 Ab Haseeb.All Right Reserved.</p>
+    </div>
+  </footer>
+  <!-- back to top button -->
+  <a href="#home" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
